@@ -1,5 +1,7 @@
 # Oracle Agentic AI Foundations — Plataforma de Estudo
 
+![Cloud é músculo. IA é cérebro. Dados são coração.](webapp/assets/brand/cerebro-coracao-musculos.jpg)
+
 Uma plataforma completa de estudo — não só anotações — construída em cima
 do curso **Oracle Agentic AI Foundations** (Oracle University): um webapp
 navegável com o conteúdo de todos os módulos, **6 laboratórios Python
