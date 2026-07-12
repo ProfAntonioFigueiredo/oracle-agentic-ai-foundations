@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oracle Agentic AI Foundations — Plano de Estudo</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <button class="sidebar-toggle" id="sidebarToggle" aria-label="Abrir menu">☰</button>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h1>Oracle Agentic AI<br><span>Foundations</span></h1>
+        <p class="sidebar-sub">Plano de estudo navegável</p>
+      </div>
+      <div class="nav-search">
+        <input type="search" id="navSearch" placeholder="🔎 Buscar (ex: tools/call, ReAct, MCP...)" autocomplete="off">
+        <div id="navSearchResults" class="nav-search-results hidden"></div>
+      </div>
+      <div class="nav-collapse-actions">
+        <button id="collapseAll" class="mini-btn">Recolher tudo</button>
+        <button id="expandAll" class="mini-btn">Expandir tudo</button>
+      </div>
+      <nav id="nav-tree" class="nav-tree"></nav>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <main class="content">
+      <header class="content-header">
+        <div class="breadcrumb" id="breadcrumb"></div>
+        <div class="header-actions">
+          <div class="view-toggle">
+            <button id="viewSlides" class="toggle-btn active">🎞️ Slides</button>
+            <button id="viewDoc" class="toggle-btn">📄 Documento</button>
+            <button id="viewNotes" class="toggle-btn">📝 Minhas Anotações</button>
+          </div>
+          <div class="reading-controls">
+            <button id="fontDecrease" class="mini-btn" title="Diminuir fonte">A-</button>
+            <button id="fontIncrease" class="mini-btn" title="Aumentar fonte">A+</button>
+            <select id="themeSelect" class="mini-select" title="Tema de leitura">
+              <option value="dark">🌙 Escuro</option>
+              <option value="light">☀️ Claro</option>
+              <option value="sepia">📜 Sépia</option>
+              <option value="high-contrast">◐ Alto contraste</option>
+            </select>
+          </div>
+        </div>
+      </header>
+
+      <section id="welcome" class="welcome">
+        <h2>Bem-vindo ao seu Plano de Estudo</h2>
+        <p>Selecione um item no menu lateral para começar. Cada lição vira um conjunto de <strong>slides navegáveis</strong>, cada lab mostra o passo a passo com código, e cada quiz é interativo com correção na hora.</p>
+        <div class="welcome-cards" id="welcomeCards"></div>
+      </section>
+
+      <section id="slideView" class="slide-view hidden">
+        <div class="slide-stage" id="slideStage"></div>
+        <div class="slide-controls">
+          <button id="prevBtn" class="nav-btn">← Anterior</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button id="nextBtn" class="nav-btn">Próximo →</button>
+        </div>
+      </section>
+
+      <section id="docView" class="doc-view hidden"></section>
+
+      <section id="quizView" class="quiz-view hidden"></section>
+
+      <section id="notesView" class="notes-view hidden">
+        <h2>📝 Minhas Anotações</h2>
+        <p class="notes-hint" id="notesHint"></p>
+        <textarea id="notesText" class="notes-textarea" placeholder="Escreva aqui suas anotações sobre este item — o que ficou confuso, o que quer revisar depois, links úteis..."></textarea>
+        <div class="notes-actions">
+          <button id="notesSave" class="nav-btn">💾 Salvar no banco</button>
+          <span id="notesStatus" class="notes-status"></span>
+        </div>
+        <div class="notes-all">
+          <h3>Todas as suas anotações</h3>
+          <div id="notesAllList" class="notes-all-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/bucket-config.local.js" onerror="console.info('bucket-config.local.js ausente — imagens dos prints não vão carregar, resto do app funciona normal')"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

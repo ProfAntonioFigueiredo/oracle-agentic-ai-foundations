@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*wallet*/
+Wallet_*.zip
+*.pem
+*.p12
+*.jks
+*.sso
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+node_modules/
+.DS_Store

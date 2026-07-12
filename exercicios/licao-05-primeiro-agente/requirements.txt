@@ -1,0 +1,7 @@
+langchain==0.3.30
+langchain-core==0.3.86
+langchain-oci==0.2.0
+oci==2.177.0
+
+# Opcional — só necessário se usar AGENT_BRAIN=openai
+# langchain-openai==0.3.35

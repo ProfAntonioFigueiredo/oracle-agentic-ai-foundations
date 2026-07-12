@@ -1,0 +1,11 @@
+streamlit==1.50.0
+oracledb==4.0.1
+python-dotenv==1.2.1
+oci==2.177.0
+langchain-oci==0.2.0
+langchain==0.3.30
+langchain-core==0.3.86
+
+# Lab 04 (Módulo 4 — MCP). Requer Python 3.10+ (o pacote "mcp" não roda em 3.9).
+mcp>=1.7
+langchain-mcp-adapters==0.1.0

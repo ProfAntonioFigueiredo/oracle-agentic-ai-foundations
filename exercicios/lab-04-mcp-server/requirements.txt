@@ -1,0 +1,8 @@
+langchain==0.3.30
+langchain-core==0.3.86
+langchain-oci==0.2.0
+oci==2.177.0
+mcp>=1.7
+langchain-mcp-adapters==0.1.0
+
+# Requer Python 3.10 ou mais novo (o pacote "mcp" não suporta Python 3.9).
